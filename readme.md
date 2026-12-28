@@ -25,7 +25,7 @@ GTASaCraft puts Steve into GTA San Andreas. You move with Minecraft's physics, c
 
 Neither game is rewritten. Minecraft runs hidden in the background and handles the player, items and blocks. GTA handles its own world and draws everything. A GTA plugin and a Minecraft mod exchange data through shared memory.
 
-The project is a fork of [SkyCraft](https://github.com/chasmlol/SkyCraft) by chasmlol, which does the same for Skyrim. The Minecraft half comes from there and was extended for GTA; the GTA half was written for this project. It was created for a YouTube video.
+The project is a fork of [SkyCraft](https://github.com/chasmlol/SkyCraft) by chasmlol, which does the same for Skyrim. The Minecraft half comes from there and was extended for GTA; the GTA half was written for this project. It was created for a [YouTube video](https://youtu.be/PkNE0gQ7Ei8).
 
 **This is an early version: expect bugs and back up your saves. The default branch contains the stable version of the project.**
 
