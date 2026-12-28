@@ -4,8 +4,7 @@ fabric/build/
 fabric/run/
 fabric/out/
 # cmake / vcpkg
-skse/build/
-skse/vcpkg_installed/
+gta/build/
 # ide
 .vs/
 .idea/
@@ -18,3 +17,4 @@ CMakeUserPresets.json
 fabric/run-guest*/
 __pycache__/
 *.pyc
+fabric/logs/

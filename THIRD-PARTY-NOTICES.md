@@ -1,18 +1,19 @@
 # Third-party notices
 
-SkyCraft is MIT-licensed (see `LICENSE`). A release also contains, or is built from, the following.
+GTASaCraft is MIT-licensed (see `LICENSE`) and is a fork of [SkyCraft](https://github.com/chasmlol/SkyCraft) by chasmlol (MIT).
+A release also contains, or is built from, the following.
 
-## In the Skyrim plugin (`SkyCraft.dll`)
+## In the GTA San Andreas plugin (`GtaCraft.asi`)
 
 | Component | License | Source |
 |---|---|---|
-| CommonLibSSE-NG | MIT | https://github.com/alandtse/CommonLibVR/tree/ng |
-| spdlog | MIT | https://github.com/gabime/spdlog |
-| {fmt} | MIT | https://github.com/fmtlib/fmt |
-| xbyak | BSD-3-Clause | https://github.com/herumi/xbyak |
-| SimpleIni | MIT | https://github.com/brofield/simpleini |
+| plugin-sdk | zlib | https://github.com/DK22Pac/plugin-sdk |
+| safetyhook | BSL-1.0 | https://github.com/cursey/safetyhook |
+| Zydis | MIT | https://github.com/zyantific/zydis |
+| injector | zlib | https://github.com/thelink2012/injector |
+| Hooking.Patterns | MIT | https://github.com/ThirteenAG/Hooking.Patterns |
 
-## In the bundled Minecraft (`SkyCraft-Minecraft.zip`)
+## In the bundled Minecraft (`GTASaCraft-Minecraft.zip`)
 
 | Component | License | Source |
 |---|---|---|
@@ -26,6 +27,6 @@ The bundle carries Prism Launcher's full license text as `Prism/LICENSE-PrismLau
 
 Minecraft, Java and Fabric Loader aren't included. Prism Launcher downloads them from Mojang,
 the Java vendor and FabricMC after the player signs in with a Microsoft account that owns
-Minecraft: Java Edition. Skyrim, SKSE and the Address Library aren't included either.
+Minecraft: Java Edition. GTA San Andreas and an ASI loader aren't included either.
 
-SkyCraft isn't affiliated with or endorsed by Mojang, Microsoft, Bethesda or ZeniMax.
+GTASaCraft isn't affiliated with or endorsed by Mojang, Microsoft, Rockstar Games or Take-Two.

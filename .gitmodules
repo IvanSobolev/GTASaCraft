@@ -1,4 +1,4 @@
-[submodule "skse/extern/CommonLibSSE-NG"]
-	path = skse/extern/CommonLibSSE-NG
-	url = https://github.com/alandtse/CommonLibVR.git
-	branch = ng
+[submodule "gta/plugin-sdk"]
+	path = gta/plugin-sdk
+	url = https://github.com/DK22Pac/plugin-sdk.git
+	ignore = dirty

@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "id": "skycraft",
+  "id": "gtasacraft",
   "version": "${version}",
-  "name": "SkyCraft",
-  "description": "Play Skyrim with Minecraft physics, inventory and viewmodels.",
-  "authors": ["chasmlol"],
+  "name": "GTASaCraft",
+  "description": "The Minecraft half of GTASaCraft: play GTA San Andreas as a Minecraft player. Based on SkyCraft.",
+  "authors": ["chasmlol", "IvanSobolev"],
   "contact": {
-    "sources": "https://github.com/chasmlol/SkyCraft"
+    "sources": "https://github.com/IvanSobolev/GTASaCraft"
   },
   "license": "MIT",
   "environment": "client",
   "entrypoints": {
-    "main": ["dev.skycraft.SkyCraft"],
-    "client": ["dev.skycraft.client.SkyCraftClient"]
+    "main": ["dev.gtasacraft.GTASaCraft"],
+    "client": ["dev.gtasacraft.client.GTASaCraftClient"]
   },
   "mixins": [
-    "skycraft.mixins.json",
-    { "config": "skycraft.client.mixins.json", "environment": "client" }
+    "gtasacraft.mixins.json",
+    { "config": "gtasacraft.client.mixins.json", "environment": "client" }
   ],
   "depends": {
     "fabricloader": ">=0.19.5",

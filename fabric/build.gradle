@@ -23,13 +23,15 @@ loom {
 
 	runs {
 		client {
-			programArgs "--username", (System.getenv("SKYCRAFT_USERNAME") ?: "Dovahkiin")
-			vmArgs "--enable-native-access=ALL-UNNAMED", "-Dskycraft.quitWithSkyrim=false"
+			programArgs "--username", (System.getenv("GTASACRAFT_USERNAME") ?: "Dovahkiin")
+			// Dev Minecraft outlives the game unless started by it (tools/launch_minecraft.bat passes
+			// -PquitWithGame): a stale one would be reused, with old code, by the next game.
+			vmArgs "--enable-native-access=ALL-UNNAMED", "-Dgtasacraft.quitWithSkyrim=" + (project.hasProperty("quitWithGame") ? "true" : "false")
 		}
 	}
 
 	mods {
-		"skycraft" {
+		"gtasacraft" {
 			sourceSet sourceSets.main
 			sourceSet sourceSets.client
 		}

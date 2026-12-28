@@ -1,6 +1,6 @@
-"""A stand-in Skyrim for a second, local Minecraft client, to try SkyCraft multiplayer on one PC.
+"""A stand-in Skyrim for a second, local Minecraft client, to try GTASaCraft multiplayer on one PC.
 
-The guest client (started by tools/run_guest.ps1: -Dskycraft.link=Local\\SkyCraft_guest, --username
+The guest client (started by tools/run_guest.ps1: -Dgtasacraft.link=Local\\GTASaCraft_guest, --username
 Guest) joins the host's world; this script is its "Skyrim". It
   * copies the ground the host's real Skyrim describes (the host's collision messages, read without
     consuming them) to the guest, so the guest stands on the real terrain near the host;
@@ -10,7 +10,7 @@ Guest) joins the host's world; this script is its "Skyrim". It
 
     python tools/fake_guest.py [seconds] [slot_angle_degrees] [slot_radius]
 
-Several guests: give each its own link (SKYCRAFT_LINK=Local\\SkyCraft_guest2, ...; the client gets
+Several guests: give each its own link (GTASACRAFT_LINK=Local\\GTASaCraft_guest2, ...; the client gets
 the same via run_guest.ps1 -Link) and its own slot angle, so they spread around the host.
 """
 import math
@@ -20,8 +20,8 @@ import struct
 import sys
 import time
 
-os.environ.setdefault("SKYCRAFT_LINK", "Local\\SkyCraft_guest")
-import fake_skyrim as fs  # noqa: E402  (reads SKYCRAFT_LINK for its mapping name)
+os.environ.setdefault("GTASACRAFT_LINK", "Local\\GTASaCraft_guest")
+import fake_game as fs  # noqa: E402  (reads GTASACRAFT_LINK for its mapping name)
 
 KEY_W, KEY_A, KEY_S, KEY_D, KEY_SPACE, KEY_LCTRL = 26, 4, 22, 7, 44, 224  # SDL scancodes
 FOLLOW_FROM, STOP_AT, SPRINT_FROM = 1.5, 0.6, 8.0  # blocks from its spot beside the host
@@ -31,7 +31,7 @@ class HostLink:
     """Read-only view of the host's link: its player, and its Skyrim's collision messages."""
 
     def __init__(self):
-        self.m = mmap.mmap(-1, fs.OFF_COL + fs.COL_BYTES, tagname="Local\\SkyCraft_v1")
+        self.m = mmap.mmap(-1, fs.OFF_COL + fs.COL_BYTES, tagname="Local\\GTASaCraft_v1")
         self.read_at = self.col_head()  # only what the host's Skyrim sends from now on
 
     def player(self):
